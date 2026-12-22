@@ -376,3 +376,4 @@ Answering the 10-21 list (about 08:45):
 
 ## 2026-12-22
 - The boss (chat, about 14:50 CST): "Talk to docent about the newest plan and then we will discuss getting it out there for people to see"
+- The boss (chat, about 15:20 CST), answering my three questions on the kids' games page: "1. Yes" (it is the plan he meant); "2. I can get it" (a kid's drawing for a sample, with a parent's OK to show it without a name); "3. Gummy Hides is all but done. They're testing the last bits before making it an android app"
