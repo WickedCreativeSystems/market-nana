@@ -574,3 +574,6 @@ The boss asked for outside-the-box thinking during a ShelfCall round, and I kept
 ## 2026-12-22, only outlets that are publishing now
 - The boss skipped an outlet with "Nothing since septembet, I will skip it". Bring only places with a post this month, and state the date.
 - I had said no custom kids' game service showed a clear flat price. Wrong: a search found two.
+
+## 2026-12-23, sell the question, not the drawing
+- The boss: the idea is the better sell. Lead with "If you could make a video game, what would it be?" Drawings and the Scratch guide come second.
