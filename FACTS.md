@@ -381,3 +381,4 @@ Answering the 10-21 list (about 08:45):
 - The boss (chat), after I asked about an Etsy seller account: "Don't ask about Etsy. You already know about it". On record in the other bots' FACTS: suspended for good, new accounts included (vibe-cider, 11-01; vibecider4, 12-07). Etsy is closed.
 - The boss (chat, 12-22 late), on the first newsletter pitch: "Nothing since septembet, I will skip it"
 - The boss (chat, 12-23), on the kids' games pitch: "Don't you think its a better sell to offer turning your kids game idea into a real game." The fun part was asking a kid what game they would make and hearing all about it.
+- The boss (chat, 12-23), on the first newsletter email: "I already sent the first one"

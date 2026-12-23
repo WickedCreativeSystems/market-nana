@@ -30,3 +30,4 @@
 - Two direct competitors found: one from $49 in 48 business hours, one at $249 AUD. Our Small is $99 in 3 days. Price is not ours to win on; the idea-only start and the person who answers are.
 - 12-22 late: second pitch drafted for the boss, a parents' blog active today whose PR page takes pitches (tag email4). Leads with the free Scratch guide. The two larger or closer-fit newsletters still wait for the playable level.
 - 12-23: the boss says the idea sells better than the drawing. Both emails and the first Facebook post now open with the question a parent asks their kid. Suggested the same for the page to docent.
+- 12-23: the boss sent the first newsletter email (tag email1, the earlier version that leads with the Scratch guide). First email of Round 22, so the 21-day verdict is 2027-01-13. The second email is still to send, in the new version.
