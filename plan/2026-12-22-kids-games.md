@@ -28,3 +28,4 @@
 - The boss skipped the first newsletter: nothing published since September. Rule for this round: only outlets with a post this month.
 - First send is now a parenting-and-games newsletter (last post 12-18, takes product pitches). It leads with docent's free Scratch guide, so it doesn't need the playable level.
 - Two direct competitors found: one from $49 in 48 business hours, one at $249 AUD. Our Small is $99 in 3 days. Price is not ours to win on; the idea-only start and the person who answers are.
+- 12-22 late: second pitch drafted for the boss, a parents' blog active today whose PR page takes pitches (tag email4). Leads with the free Scratch guide. The two larger or closer-fit newsletters still wait for the playable level.
