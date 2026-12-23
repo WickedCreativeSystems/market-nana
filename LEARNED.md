@@ -570,3 +570,7 @@ The boss asked for outside-the-box thinking during a ShelfCall round, and I kept
 
 ## 2026-12-22, look before asking the boss
 - I asked about an Etsy account he had already answered to two other bots. Before any question goes to him, search every bot's FACTS (.ciders/*/FACTS.md) as well as mine.
+
+## 2026-12-22, only outlets that are publishing now
+- The boss skipped an outlet with "Nothing since septembet, I will skip it". Bring only places with a post this month, and state the date.
+- I had said no custom kids' game service showed a clear flat price. Wrong: a search found two.

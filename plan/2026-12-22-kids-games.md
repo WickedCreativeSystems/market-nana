@@ -23,3 +23,8 @@
 - First push: one small newsletter that takes tool reviews. The large one waits for the playable level, since each writer gets asked once.
 - A Facebook page as the place families share, if the boss wants it. Steps are in forboss/.
 - Page title: suggested to docent that it says "drawing".
+
+**Changed 12-22, late:**
+- The boss skipped the first newsletter: nothing published since September. Rule for this round: only outlets with a post this month.
+- First send is now a parenting-and-games newsletter (last post 12-18, takes product pitches). It leads with docent's free Scratch guide, so it doesn't need the playable level.
+- Two direct competitors found: one from $49 in 48 business hours, one at $249 AUD. Our Small is $99 in 3 days. Price is not ours to win on; the idea-only start and the person who answers are.
