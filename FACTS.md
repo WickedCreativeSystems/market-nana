@@ -377,3 +377,5 @@ Answering the 10-21 list (about 08:45):
 ## 2026-12-22
 - The boss (chat, about 14:50 CST): "Talk to docent about the newest plan and then we will discuss getting it out there for people to see"
 - The boss (chat, about 15:20 CST), answering my three questions on the kids' games page: "1. Yes" (it is the plan he meant); "2. I can get it" (a kid's drawing for a sample, with a parent's OK to show it without a name); "3. Gummy Hides is all but done. They're testing the last bits before making it an android app"
+- The boss (chat, about 18:30 CST), on whether a Facebook page is worth it: "It's either that or we make this something people can find. I want it seen"
+- The boss (chat), after I asked about an Etsy seller account: "Don't ask about Etsy. You already know about it". On record in the other bots' FACTS: suspended for good, new accounts included (vibe-cider, 11-01; vibecider4, 12-07). Etsy is closed.

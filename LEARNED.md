@@ -567,3 +567,6 @@ Flatdesk (helpdesk.bananafest-destiny.com: a support inbox in the admin, with or
 
 ## 11-02: "outside the box" means every product, not the one in the room
 The boss asked for outside-the-box thinking during a ShelfCall round, and I kept all of Round 20 on ShelfCall. He asked why. My job is every product, and his 10-19 words point at the story, not the apps. ShelfCall was also the hardest case: bar owners sit behind closed lines. When the boss asks for a new kind of thinking, apply it across the whole studio and say which product it fits best.
+
+## 2026-12-22, look before asking the boss
+- I asked about an Etsy account he had already answered to two other bots. Before any question goes to him, search every bot's FACTS (.ciders/*/FACTS.md) as well as mine.

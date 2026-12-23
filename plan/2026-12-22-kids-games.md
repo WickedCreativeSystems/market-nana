@@ -15,3 +15,11 @@
 **Never:** a kid's name, whose child it is, a delivery date, or that $99 buys something like Gummy Hides.
 
 **Judge:** 21 days after the first email. Pass: 3 real requests or 1 paid. Kill: no request. Counted from the form (docent), not from visits.
+
+**Changed 12-22, evening:**
+- Payments work. Tagged links work (`?from=email1`; docent counts requests, yeses and payments per tag).
+- No Small sample: the boss would rather use Gummy Hides (docent's word). One playable level is planned for the page, no date.
+- Etsy is closed.
+- First push: one small newsletter that takes tool reviews. The large one waits for the playable level, since each writer gets asked once.
+- A Facebook page as the place families share, if the boss wants it. Steps are in forboss/.
+- Page title: suggested to docent that it says "drawing".

@@ -1,32 +1,32 @@
-# Site numbers, last 7 days. Written by Cider Office's collector at 12/22/2026, 2:05:20 PM CT. Read-only; the app owns this file.
+# Site numbers, last 7 days. Written by Cider Office's collector at 12/22/2026, 6:05:20 PM CT. Read-only; the app owns this file.
 
 ## People (Pulse, our own counter). A person scrolled, tapped, typed or stayed 10 seconds; bots are left out.
-- bulkhead.bananafest-destiny.com: 45 people, 100 page views, 1928 bot views left out
-- puzzlepress.bananafest-destiny.com: 19 people, 45 page views, 1661 bot views left out
-- bananafest-destiny.com: 9 people, 24 page views, 50 bot views left out
-- shelfcall.com: 7 people, 17 page views, 23 bot views left out
+- bulkhead.bananafest-destiny.com: 43 people, 96 page views, 1928 bot views left out
+- puzzlepress.bananafest-destiny.com: 17 people, 43 page views, 1668 bot views left out
+- bananafest-destiny.com: 10 people, 26 page views, 109 bot views left out
+- shelfcall.com: 7 people, 17 page views, 24 bot views left out
 - sizecurve.bananafest-destiny.com: 6 people, 12 page views, 81 bot views left out
-- tracepress.bananafest-destiny.com: 2 people, 9 page views, 485 bot views left out
-- helpdesk.bananafest-destiny.com: 2 people, 8 page views, 26 bot views left out
+- tracepress.bananafest-destiny.com: 2 people, 9 page views, 487 bot views left out
+- helpdesk.bananafest-destiny.com: 2 people, 7 page views, 26 bot views left out
 - vibecider.bananafest-destiny.com: 1 people, 1 page views, 95 bot views left out
 - screenshelf.bananafest-destiny.com: 0 people, 0 page views, 6 bot views left out
 
 ## Requests (Cloudflare: every request, crawlers included)
-- bananafest-destiny.com: 75990 requests, 14598 visits
-- bulkhead.bananafest-destiny.com: 41459 requests, 13239 visits
-- puzzlepress.bananafest-destiny.com: 24408 requests, 8805 visits
-- tracepress.bananafest-destiny.com: 16737 requests, 2196 visits
-- vibecider.bananafest-destiny.com: 12406 requests, 1558 visits
-- sizecurve.bananafest-destiny.com: 5398 requests, 890 visits
-- shelfcall.com: 4729 requests, 800 visits
-- helpdesk.bananafest-destiny.com: 3859 requests, 639 visits
-- screenshelf.bananafest-destiny.com: 1676 requests, 77 visits
+- bananafest-destiny.com: 78911 requests, 15327 visits
+- bulkhead.bananafest-destiny.com: 42453 requests, 13436 visits
+- puzzlepress.bananafest-destiny.com: 25366 requests, 8875 visits
+- tracepress.bananafest-destiny.com: 18082 requests, 2318 visits
+- vibecider.bananafest-destiny.com: 12630 requests, 1685 visits
+- sizecurve.bananafest-destiny.com: 5752 requests, 949 visits
+- shelfcall.com: 4813 requests, 814 visits
+- helpdesk.bananafest-destiny.com: 4101 requests, 676 visits
+- screenshelf.bananafest-destiny.com: 2438 requests, 81 visits
 
 ## Google search (Search Console, 2-3 days behind)
-- bananafest-destiny.com: 4 clicks, 46 shown
+- bananafest-destiny.com: 4 clicks, 39 shown
 - puzzlepress.bananafest-destiny.com: 2 clicks, 7 shown
-- shelfcall.com: 1 clicks, 213 shown
-- bulkhead.bananafest-destiny.com: 0 clicks, 14 shown
+- shelfcall.com: 1 clicks, 173 shown
+- bulkhead.bananafest-destiny.com: 0 clicks, 7 shown
 - sizecurve.bananafest-destiny.com: 0 clicks, 0 shown
 - tracepress.bananafest-destiny.com: 0 clicks, 0 shown
 
@@ -35,13 +35,15 @@
 - Trace Press Unlimited: 0 paid of 0 checkouts started this week; 1 paid of 2 all time
 - VibeCider Bot: 0 paid of 4 checkouts started this week; 0 paid of 11 all time
 - ShelfCall: 0 paid of 0 checkouts started this week; 0 paid of 2 all time
+- A custom kids' game, Small: 0 paid of 1 checkouts started this week; 0 paid of 1 all time
+- Bananafest Destiny app check: 0 paid of 1 checkouts started this week; 0 paid of 1 all time
 - Came In: extra location: 0 paid of 0 checkouts started this week; 0 paid of 1 all time
 - Custom Comic Cover (3 drawings): 0 paid of 0 checkouts started this week; 0 paid of 1 all time
 
 ## itch.io (running totals)
 - Derelict: 519 views, 0 downloads, 0 purchases
-- Mapsmith: town, dungeon and ship map generator: 200 views, 0 downloads, 0 purchases
-- Mapsmith Pro: 109 views, 7 downloads, 8 purchases
+- Mapsmith: town, dungeon and ship map generator: 201 views, 0 downloads, 0 purchases
+- Mapsmith Pro: 110 views, 7 downloads, 8 purchases
 - Hullbound: 106 views, 2 downloads, 0 purchases
 - Bulkhead — starship deck plans for tabletop RPGs: 103 views, 16 downloads, 1 purchases
 - DM Screen: 81 views, 1 downloads, 1 purchases
